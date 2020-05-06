@@ -66,6 +66,39 @@ def some_method
 end
 ```
 
+Do **not** add extra spacing just to align assignments/arguments across multiple lines:
+
+```ruby
+# bad
+ActionMailer::Base.default_options          = config['default_options'].symbolize_keys
+ActionMailer::Base.default_url_options      = config['default_url_options'].symbolize_keys
+ActionMailer::Base.deliver_later_queue_name = :dradis_mailers
+ActionMailer::Base.smtp_settings            = config['smtp_settings'].symbolize_keys
+
+# good
+ActionMailer::Base.default_options = config['default_options'].symbolize_keys
+ActionMailer::Base.default_url_options = config['default_url_options'].symbolize_keys
+ActionMailer::Base.deliver_later_queue_name = :dradis_mailers
+ActionMailer::Base.smtp_settings = config['smtp_settings'].symbolize_keys
+
+# bad
+importer = plugin::Importer.new(
+  default_user_id:  default_user_id,
+  logger:           logger,
+  plugin:           plugin,
+  project_id:       project_id
+)
+
+# good
+importer = plugin::Importer.new(
+  default_user_id: default_user_id,
+  logger: logger,
+  plugin: plugin,
+  project_id: project_id
+)
+```
+
+
 Specs
 -----
 
