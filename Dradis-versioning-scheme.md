@@ -5,7 +5,7 @@ Dradis versions are composed of three digits MAJOR.MINOR.TINY
 To check the version of any Dradis instance, go to the **dradis-X.Y** folder and:
 
     cd server/
-    ruby -Ilib/core/ -rversion -e 'puts Core::VERSION::STRING'
+    ruby -Ilib/dradis/ce -rversion -e 'puts Dradis::CE::VERSION::STRING'
 
 The rules
 ---------
