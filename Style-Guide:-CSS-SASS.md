@@ -19,7 +19,7 @@ Within the layout folder, you will typically see 3 main directories:
 * `theme.scss` 
   * This is the stylesheet manifest that is referenced in HTML and contains imports of all other stylesheets like SMACSS, Bootstrap, Font Awesome, etc.
 
-Note: If the stylesheet is shared by multiple layouts (ie: Tylium, Application, and/or Setup) the stylesheet is located in:
+**Note:** If the stylesheet is shared by multiple layouts (ie: Tylium, Application, and/or Setup, etc) the stylesheet is located in:
 `app/assets/stylesheets/shared`
 
 Code
