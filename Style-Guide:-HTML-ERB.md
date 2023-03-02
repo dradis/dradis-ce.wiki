@@ -3,6 +3,8 @@ Architecture
 
 All HTML files are located in `app/views/`.
 
+Please also refer to the [Front-end Accessibility Guidelines](https://github.com/dradis/dradis-ce/wiki/Front-end-Accessibility-Guidelines)
+
 Code
 -
 
