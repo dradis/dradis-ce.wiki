@@ -29,6 +29,7 @@ Code
 * Sort selectors in CSS files alphabetically regardless if the selector is an element, class, id, pseudo-selector, etc.
 * Sort all properties alphabetically so we naturally end up with alpha ordered declaration blocks.
 * Try your best to avoid using `!important;`, instead re-visit the CSS to see if it can be optimized.
+* Do not use inline `style` attributes
 * To assign an image to a background do not use:
 ```css
 .some-class {
