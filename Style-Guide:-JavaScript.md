@@ -26,6 +26,7 @@ Code
 * Select elements using data-attributes not class names, element types, or id's. If you are working on a script and notice it is depending on CSS class names, element id's, etc, convert the script to use data-attributes.
 * Use Vanilla JS (optionally with jQuery), do not use CoffeeScript. When working on a script that currently uses CoffeeScript, submit a separate PR to convert CoffeeScript to Vanilla JS. This makes reviewing the code easier rather than translating and editing/adding code in one PR. Once this CS->JS translation PR is merged to develop, update the feature branch by merging the develop branch into the feature branch and add in the new vanilla JS.
 * Use descriptive comments when adding in new code that is obscure.
+* Do not use inline `onchange` attributes (or similar)
 * Use `turbolinks:load` event listeners instead of `DOMContentLoaded`, `window.onload`, jQuery ready etc. 
 ```javascript
 document.addEventListener("turbolinks:load", function(){
