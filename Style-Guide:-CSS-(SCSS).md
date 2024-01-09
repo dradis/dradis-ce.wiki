@@ -30,6 +30,7 @@ Code
 * Sort all properties alphabetically so we naturally end up with alpha ordered declaration blocks.
 * Try your best to avoid using `!important;`, instead re-visit the CSS to see if it can be optimized.
 * Do not use inline `style` attributes
+* Avoid using px units and instead use rem/em/ch/etc
 * To assign an image to a background do not use:
 ```css
 .some-class {
