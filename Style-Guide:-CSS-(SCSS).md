@@ -26,7 +26,7 @@ Code
 -
 
 * Reference colors using the variables found in /smacss/variables.scss
-* Sort selectors in CSS files alphabetically regardless if the selector is an element, class, id, pseudo-selector, etc.
+* Sort selectors in CSS files alphabetically regardless if the selector is an element, class, id, pseudo-selector, etc. (where it doesn't interfere with the order of the cascade)
 * Sort all properties alphabetically so we naturally end up with alpha ordered declaration blocks.
 * Try your best to avoid using `!important;`, instead re-visit the CSS to see if it can be optimized.
 * Do not use inline `style` attributes
