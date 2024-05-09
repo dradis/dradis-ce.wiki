@@ -2,7 +2,7 @@ We try to at least meet Level A of the [WCAG 2.0 Guidelines](https://www.w3.org/
 
 While developing Dradis features, ensure that:
 * All input elements must have a single <label> element.
-  * Add 'sr-only' class where necessary if we don't want the label visible in the UI.
+  * Add 'visually-hidden' class where necessary if we don't want the label visible in the UI.
 * All images that are a link need alt text
 * All aria-labelledby attributes must be associated with a DOM ID containing text.
 * All text elements must have a minimum 4.5:1 contrast ratio (WCAG Level A).
