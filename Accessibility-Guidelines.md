@@ -1,7 +1,7 @@
 We try to at least meet Level A of the [WCAG 2.0 Guidelines](https://www.w3.org/TR/WCAG20/#guidelines) and [Section 508 standards](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-section-508-standards/guide-to-the-section-508-standards/web-based-intranet-and-internet-information-and-applications-1194-22).
 
 While developing Dradis features, ensure that:
-* All input elements must have a single <label> element.
+* All input elements must have a single `<label>` element.
   * Add 'visually-hidden' class where necessary if we don't want the label visible in the UI.
 * All images that are a link need alt text
 * All aria-labelledby attributes must be associated with a DOM ID containing text.
