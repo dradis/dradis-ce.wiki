@@ -1,4 +1,4 @@
-We try to at least meet Level A of the [WCAG 2.0 Guidelines](https://www.w3.org/TR/WCAG20/#guidelines) and [Section 508 standards](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-section-508-standards/guide-to-the-section-508-standards/web-based-intranet-and-internet-information-and-applications-1194-22).
+We try to at least meet Level A of the [WCAG 2.1 Guidelines](https://www.w3.org/TR/WCAG21/) and [Section 508 standards](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-section-508-standards/guide-to-the-section-508-standards/web-based-intranet-and-internet-information-and-applications-1194-22).
 
 While developing Dradis features, ensure that:
 * All input elements must have a single `<label>` element.
